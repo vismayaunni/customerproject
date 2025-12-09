@@ -1,0 +1,13 @@
+<h2>Customers with @example.com Emails</h2>
+
+<ul>
+    {% for c in customers %}
+        <li>{{ c.name }} - {{ c.email }}</li>
+    {% empty %}
+        <li>No customers match filter.</li>
+    {% endfor %}
+</ul>
+
+<br>
+<a href="/add/">Add Customer</a> |
+<a href="/customers/">View All Customers</a>
